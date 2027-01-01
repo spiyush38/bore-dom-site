@@ -1,11 +1,11 @@
 {
-    "name": "bore-dom — demo",
+    "name": "bore-dom",
     "short_name": "bore-dom",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
     "theme_color": "#0A0A0C",
-    "description": "Interactive preview of bore-dom: find verified people in Pune who want to do the same thing today. Sample data.",
+    "description": "Find verified people in Pune who are up for the same thing today. Not a dating app, and no swiping.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
