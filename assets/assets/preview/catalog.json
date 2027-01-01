@@ -1,0 +1,847 @@
+{
+  "moods": [
+    {
+      "id": "coffee",
+      "label": "Coffee & long talks",
+      "emoji": "☕",
+      "description": "Slow mornings, filter coffee, and conversations that do not need a plan.",
+      "sort_order": 10
+    },
+    {
+      "id": "move",
+      "label": "Move & sweat",
+      "emoji": "💪",
+      "description": "Gym, runs, rides, and anything that gets the heart rate up.",
+      "sort_order": 20
+    },
+    {
+      "id": "culture",
+      "label": "Culture & cinema",
+      "emoji": "🎬",
+      "description": "Movies, gigs, stand-up, art, and everything worth leaving the house for.",
+      "sort_order": 30
+    },
+    {
+      "id": "night",
+      "label": "Night out",
+      "emoji": "🌙",
+      "description": "Dinner, drinks, dancing, and the good kind of late night.",
+      "sort_order": 40
+    },
+    {
+      "id": "food",
+      "label": "Food crawl",
+      "emoji": "🍜",
+      "description": "New restaurants, street food, and people who plan trips around meals.",
+      "sort_order": 50
+    },
+    {
+      "id": "explore",
+      "label": "Explore Pune",
+      "emoji": "🛕",
+      "description": "Heritage walks, fort hikes, day trips, and hidden corners of the city.",
+      "sort_order": 60
+    },
+    {
+      "id": "play",
+      "label": "Chill & play",
+      "emoji": "🎲",
+      "description": "Board games, arcade nights, bowling, and low-pressure fun.",
+      "sort_order": 70
+    },
+    {
+      "id": "new",
+      "label": "New in town",
+      "emoji": "🧳",
+      "description": "Just moved? Find your people and your places.",
+      "sort_order": 80
+    },
+    {
+      "id": "create",
+      "label": "Create & learn",
+      "emoji": "🎨",
+      "description": "Pottery, dance, music jams, writing, and trying something new.",
+      "sort_order": 90
+    },
+    {
+      "id": "give",
+      "label": "Give back",
+      "emoji": "🤝",
+      "description": "Volunteering, clean-ups, shelter days, and doing something useful together.",
+      "sort_order": 100
+    },
+    {
+      "id": "road",
+      "label": "Road trip",
+      "emoji": "🚗",
+      "description": "Day drives, weekend getaways, and playlists that deserve a highway.",
+      "sort_order": 110
+    },
+    {
+      "id": "fan",
+      "label": "Sports fan",
+      "emoji": "🏟️",
+      "description": "Match screenings, stadium days, and friendly arguments about the game.",
+      "sort_order": 120
+    }
+  ],
+  "interests": [
+    {
+      "id": "coffee",
+      "mood_id": "coffee",
+      "label": "Coffee",
+      "emoji": "☕",
+      "description": "Find a quiet cafe and actually talk.",
+      "sort_order": 10
+    },
+    {
+      "id": "brunch",
+      "mood_id": "coffee",
+      "label": "Brunch",
+      "emoji": "🥐",
+      "description": "A slow weekend table for two or a small group.",
+      "sort_order": 20
+    },
+    {
+      "id": "bookstore",
+      "mood_id": "coffee",
+      "label": "Bookstore browse",
+      "emoji": "📚",
+      "description": "Wander a bookstore and leave with too many books.",
+      "sort_order": 30
+    },
+    {
+      "id": "boardgame_cafe",
+      "mood_id": "coffee",
+      "label": "Board game cafe",
+      "emoji": "🎲",
+      "description": "Low-pressure games and a long conversation.",
+      "sort_order": 40
+    },
+    {
+      "id": "gym",
+      "mood_id": "move",
+      "label": "Gym",
+      "emoji": "🏋️",
+      "description": "A training partner who actually shows up.",
+      "sort_order": 10
+    },
+    {
+      "id": "running",
+      "mood_id": "move",
+      "label": "Running",
+      "emoji": "🏃",
+      "description": "Easy miles, intervals, or a weekend loop.",
+      "sort_order": 20
+    },
+    {
+      "id": "marathon",
+      "mood_id": "move",
+      "label": "Marathon training",
+      "emoji": "🏅",
+      "description": "Long-run company for the next race.",
+      "sort_order": 30
+    },
+    {
+      "id": "cycling",
+      "mood_id": "move",
+      "label": "Cycling",
+      "emoji": "🚴",
+      "description": "Early rides, city loops, or a coffee stop.",
+      "sort_order": 40
+    },
+    {
+      "id": "badminton",
+      "mood_id": "move",
+      "label": "Badminton",
+      "emoji": "🏸",
+      "description": "Book a court and play a few games.",
+      "sort_order": 50
+    },
+    {
+      "id": "football",
+      "mood_id": "move",
+      "label": "Football",
+      "emoji": "⚽",
+      "description": "A kickabout or a proper five-a-side.",
+      "sort_order": 60
+    },
+    {
+      "id": "cricket",
+      "mood_id": "move",
+      "label": "Cricket",
+      "emoji": "🏏",
+      "description": "Gully cricket, nets, or a weekend match.",
+      "sort_order": 70
+    },
+    {
+      "id": "swimming",
+      "mood_id": "move",
+      "label": "Swimming",
+      "emoji": "🏊",
+      "description": "Laps, drills, or just getting back in the water.",
+      "sort_order": 80
+    },
+    {
+      "id": "yoga",
+      "mood_id": "move",
+      "label": "Yoga",
+      "emoji": "🧘",
+      "description": "A class together or a park session.",
+      "sort_order": 90
+    },
+    {
+      "id": "trekking",
+      "mood_id": "move",
+      "label": "Trekking",
+      "emoji": "🥾",
+      "description": "Sahyadri trails and early starts.",
+      "sort_order": 100
+    },
+    {
+      "id": "pickleball",
+      "mood_id": "move",
+      "label": "Pickleball",
+      "emoji": "🎾",
+      "description": "The easiest way to make a new court friend.",
+      "sort_order": 110
+    },
+    {
+      "id": "movie",
+      "mood_id": "culture",
+      "label": "Movie",
+      "emoji": "🎬",
+      "description": "Pick a film and argue about it after.",
+      "sort_order": 10
+    },
+    {
+      "id": "concert",
+      "mood_id": "culture",
+      "label": "Concert",
+      "emoji": "🎵",
+      "description": "Live music, big or small.",
+      "sort_order": 20
+    },
+    {
+      "id": "standup",
+      "mood_id": "culture",
+      "label": "Stand-up comedy",
+      "emoji": "🎤",
+      "description": "A comedy night that is better with company.",
+      "sort_order": 30
+    },
+    {
+      "id": "theatre",
+      "mood_id": "culture",
+      "label": "Theatre",
+      "emoji": "🎭",
+      "description": "Plays, improv, and experimental stages.",
+      "sort_order": 40
+    },
+    {
+      "id": "art",
+      "mood_id": "culture",
+      "label": "Art gallery",
+      "emoji": "🖼️",
+      "description": "Galleries, open studios, and art walks.",
+      "sort_order": 50
+    },
+    {
+      "id": "museum",
+      "mood_id": "culture",
+      "label": "Museum",
+      "emoji": "🏛️",
+      "description": "History, science, and strange collections.",
+      "sort_order": 60
+    },
+    {
+      "id": "film_festival",
+      "mood_id": "culture",
+      "label": "Film festival",
+      "emoji": "🎞️",
+      "description": "A day of screenings and post-film chai.",
+      "sort_order": 70
+    },
+    {
+      "id": "dinner",
+      "mood_id": "night",
+      "label": "Dinner",
+      "emoji": "🍽️",
+      "description": "A proper meal, not just drinks.",
+      "sort_order": 10
+    },
+    {
+      "id": "drinks",
+      "mood_id": "night",
+      "label": "Drinks",
+      "emoji": "🍸",
+      "description": "A cocktail, a beer, or a long overdue catch-up.",
+      "sort_order": 20
+    },
+    {
+      "id": "clubbing",
+      "mood_id": "night",
+      "label": "Clubbing",
+      "emoji": "🪩",
+      "description": "Dance until the lights come on.",
+      "sort_order": 30
+    },
+    {
+      "id": "karaoke",
+      "mood_id": "night",
+      "label": "Karaoke",
+      "emoji": "🎤",
+      "description": "No talent required. Confidence helps.",
+      "sort_order": 40
+    },
+    {
+      "id": "screening",
+      "mood_id": "night",
+      "label": "Match screening",
+      "emoji": "📺",
+      "description": "A big screen, a crowd, and a close game.",
+      "sort_order": 50
+    },
+    {
+      "id": "street_food",
+      "mood_id": "food",
+      "label": "Street food",
+      "emoji": "🍢",
+      "description": "The best stalls are always a little crowded.",
+      "sort_order": 10
+    },
+    {
+      "id": "new_restaurant",
+      "mood_id": "food",
+      "label": "New restaurant",
+      "emoji": "🍜",
+      "description": "Try the place everyone is talking about.",
+      "sort_order": 20
+    },
+    {
+      "id": "cooking",
+      "mood_id": "food",
+      "label": "Cook together",
+      "emoji": "🍳",
+      "description": "A shared kitchen and a messy first attempt.",
+      "sort_order": 30
+    },
+    {
+      "id": "dessert",
+      "mood_id": "food",
+      "label": "Dessert run",
+      "emoji": "🍰",
+      "description": "A very serious tour of the city's sweet spots.",
+      "sort_order": 40
+    },
+    {
+      "id": "food_truck",
+      "mood_id": "food",
+      "label": "Food trucks",
+      "emoji": "🚚",
+      "description": "Follow the trucks and split everything.",
+      "sort_order": 50
+    },
+    {
+      "id": "heritage_walk",
+      "mood_id": "explore",
+      "label": "Heritage walk",
+      "emoji": "🏛️",
+      "description": "Old Pune, one story at a time.",
+      "sort_order": 10
+    },
+    {
+      "id": "fort_hike",
+      "mood_id": "explore",
+      "label": "Fort hike",
+      "emoji": "🏰",
+      "description": "Sinhagad, Lohagad, and the early-morning views.",
+      "sort_order": 20
+    },
+    {
+      "id": "day_trip",
+      "mood_id": "explore",
+      "label": "Day trip",
+      "emoji": "🚌",
+      "description": "Leave the city and be back by dinner.",
+      "sort_order": 30
+    },
+    {
+      "id": "photo_walk",
+      "mood_id": "explore",
+      "label": "Photo walk",
+      "emoji": "📷",
+      "description": "Golden hour, old lanes, and a camera.",
+      "sort_order": 40
+    },
+    {
+      "id": "temple_run",
+      "mood_id": "explore",
+      "label": "Temple run",
+      "emoji": "🛕",
+      "description": "A quiet morning circuit of the city's temples.",
+      "sort_order": 50
+    },
+    {
+      "id": "nature_walk",
+      "mood_id": "explore",
+      "label": "Nature walk",
+      "emoji": "🌿",
+      "description": "Parks, riversides, and a break from screens.",
+      "sort_order": 60
+    },
+    {
+      "id": "gaming",
+      "mood_id": "play",
+      "label": "Gaming",
+      "emoji": "🎮",
+      "description": "Co-op nights, LAN cafes, or a friendly rivalry.",
+      "sort_order": 10
+    },
+    {
+      "id": "board_games",
+      "mood_id": "play",
+      "label": "Board games",
+      "emoji": "🎲",
+      "description": "Catan, Codenames, and a table full of snacks.",
+      "sort_order": 20
+    },
+    {
+      "id": "bowling",
+      "mood_id": "play",
+      "label": "Bowling",
+      "emoji": "🎳",
+      "description": "Bad form, good company.",
+      "sort_order": 30
+    },
+    {
+      "id": "arcade",
+      "mood_id": "play",
+      "label": "Arcade",
+      "emoji": "🕹️",
+      "description": "Old-school cabinets and a stack of tokens.",
+      "sort_order": 40
+    },
+    {
+      "id": "pool",
+      "mood_id": "play",
+      "label": "Pool",
+      "emoji": "🎱",
+      "description": "A table, a queue, and a long evening.",
+      "sort_order": 50
+    },
+    {
+      "id": "chess",
+      "mood_id": "play",
+      "label": "Chess",
+      "emoji": "♟️",
+      "description": "A park board or a cafe table.",
+      "sort_order": 60
+    },
+    {
+      "id": "city_tour",
+      "mood_id": "new",
+      "label": "City tour",
+      "emoji": "🗺️",
+      "description": "See the landmarks and the places locals actually go.",
+      "sort_order": 10
+    },
+    {
+      "id": "meetup",
+      "mood_id": "new",
+      "label": "Meetup",
+      "emoji": "🫂",
+      "description": "A small, low-pressure group of new people.",
+      "sort_order": 20
+    },
+    {
+      "id": "coworking",
+      "mood_id": "new",
+      "label": "Co-working",
+      "emoji": "💻",
+      "description": "Work alongside someone instead of alone at home.",
+      "sort_order": 30
+    },
+    {
+      "id": "language_exchange",
+      "mood_id": "new",
+      "label": "Language exchange",
+      "emoji": "🗣️",
+      "description": "Practice a language and meet someone new.",
+      "sort_order": 40
+    },
+    {
+      "id": "pottery",
+      "mood_id": "create",
+      "label": "Pottery",
+      "emoji": "🏺",
+      "description": "Get your hands dirty and make something.",
+      "sort_order": 10
+    },
+    {
+      "id": "dance",
+      "mood_id": "create",
+      "label": "Dance class",
+      "emoji": "💃",
+      "description": "Salsa, hip-hop, or just moving badly together.",
+      "sort_order": 20
+    },
+    {
+      "id": "music_jam",
+      "mood_id": "create",
+      "label": "Music jam",
+      "emoji": "🎸",
+      "description": "Bring an instrument or just listen.",
+      "sort_order": 30
+    },
+    {
+      "id": "writing",
+      "mood_id": "create",
+      "label": "Writing circle",
+      "emoji": "✍️",
+      "description": "A quiet table and a shared deadline.",
+      "sort_order": 40
+    },
+    {
+      "id": "coding",
+      "mood_id": "create",
+      "label": "Build something",
+      "emoji": "🧑‍💻",
+      "description": "A side project, a hack night, or a study buddy.",
+      "sort_order": 50
+    },
+    {
+      "id": "volunteering",
+      "mood_id": "give",
+      "label": "Volunteering",
+      "emoji": "🤝",
+      "description": "A few hours for something that matters.",
+      "sort_order": 10
+    },
+    {
+      "id": "cleanup",
+      "mood_id": "give",
+      "label": "Clean-up drive",
+      "emoji": "🧹",
+      "description": "Parks, rivers, and streets that deserve better.",
+      "sort_order": 20
+    },
+    {
+      "id": "animal_shelter",
+      "mood_id": "give",
+      "label": "Animal shelter",
+      "emoji": "🐾",
+      "description": "Walk dogs, feed cats, and help out.",
+      "sort_order": 30
+    },
+    {
+      "id": "mentorship",
+      "mood_id": "give",
+      "label": "Mentorship",
+      "emoji": "🧑‍🏫",
+      "description": "Teach a skill or learn one from someone.",
+      "sort_order": 40
+    },
+    {
+      "id": "drive",
+      "mood_id": "road",
+      "label": "Long drive",
+      "emoji": "🚗",
+      "description": "A highway, a playlist, and a destination.",
+      "sort_order": 10
+    },
+    {
+      "id": "bike_trip",
+      "mood_id": "road",
+      "label": "Bike trip",
+      "emoji": "🏍️",
+      "description": "Two wheels and a free Sunday.",
+      "sort_order": 20
+    },
+    {
+      "id": "weekend_getaway",
+      "mood_id": "road",
+      "label": "Weekend getaway",
+      "emoji": "🏕️",
+      "description": "A night or two outside Pune.",
+      "sort_order": 30
+    },
+    {
+      "id": "cricket_match",
+      "mood_id": "fan",
+      "label": "Cricket match",
+      "emoji": "🏏",
+      "description": "Stadium, screening, or a serious watch party.",
+      "sort_order": 10
+    },
+    {
+      "id": "football_match",
+      "mood_id": "fan",
+      "label": "Football match",
+      "emoji": "⚽",
+      "description": "A screen, a jersey, and ninety minutes.",
+      "sort_order": 20
+    },
+    {
+      "id": "f1",
+      "mood_id": "fan",
+      "label": "F1 screening",
+      "emoji": "🏎️",
+      "description": "Early alarms and a race-day breakfast.",
+      "sort_order": 30
+    },
+    {
+      "id": "badminton_league",
+      "mood_id": "fan",
+      "label": "Badminton league",
+      "emoji": "🏸",
+      "description": "A regular weekly game with a scoreboard.",
+      "sort_order": 40
+    }
+  ],
+  "areas": [
+    {
+      "id": "koregaon_park",
+      "city": "Pune",
+      "name": "Koregaon Park",
+      "zone": "Central",
+      "lat": 18.5362,
+      "lng": 73.8939,
+      "sort_order": 10
+    },
+    {
+      "id": "kalyani_nagar",
+      "city": "Pune",
+      "name": "Kalyani Nagar",
+      "zone": "East",
+      "lat": 18.5484,
+      "lng": 73.9067,
+      "sort_order": 20
+    },
+    {
+      "id": "viman_nagar",
+      "city": "Pune",
+      "name": "Viman Nagar",
+      "zone": "East",
+      "lat": 18.5679,
+      "lng": 73.9143,
+      "sort_order": 30
+    },
+    {
+      "id": "kharadi",
+      "city": "Pune",
+      "name": "Kharadi",
+      "zone": "East",
+      "lat": 18.551,
+      "lng": 73.94,
+      "sort_order": 40
+    },
+    {
+      "id": "hadapsar",
+      "city": "Pune",
+      "name": "Hadapsar",
+      "zone": "East",
+      "lat": 18.5089,
+      "lng": 73.926,
+      "sort_order": 50
+    },
+    {
+      "id": "magarpatta",
+      "city": "Pune",
+      "name": "Magarpatta",
+      "zone": "East",
+      "lat": 18.515,
+      "lng": 73.928,
+      "sort_order": 60
+    },
+    {
+      "id": "kondhwa",
+      "city": "Pune",
+      "name": "Kondhwa",
+      "zone": "South",
+      "lat": 18.463,
+      "lng": 73.9,
+      "sort_order": 70
+    },
+    {
+      "id": "nibm",
+      "city": "Pune",
+      "name": "NIBM Road",
+      "zone": "South",
+      "lat": 18.458,
+      "lng": 73.905,
+      "sort_order": 80
+    },
+    {
+      "id": "camp",
+      "city": "Pune",
+      "name": "Camp",
+      "zone": "Central",
+      "lat": 18.512,
+      "lng": 73.879,
+      "sort_order": 90
+    },
+    {
+      "id": "deccan",
+      "city": "Pune",
+      "name": "Deccan",
+      "zone": "Central",
+      "lat": 18.514,
+      "lng": 73.841,
+      "sort_order": 100
+    },
+    {
+      "id": "fc_road",
+      "city": "Pune",
+      "name": "FC Road",
+      "zone": "Central",
+      "lat": 18.523,
+      "lng": 73.842,
+      "sort_order": 110
+    },
+    {
+      "id": "model_colony",
+      "city": "Pune",
+      "name": "Model Colony",
+      "zone": "Central",
+      "lat": 18.535,
+      "lng": 73.835,
+      "sort_order": 120
+    },
+    {
+      "id": "shivajinagar",
+      "city": "Pune",
+      "name": "Shivajinagar",
+      "zone": "Central",
+      "lat": 18.5308,
+      "lng": 73.8478,
+      "sort_order": 130
+    },
+    {
+      "id": "yerwada",
+      "city": "Pune",
+      "name": "Yerwada",
+      "zone": "North",
+      "lat": 18.553,
+      "lng": 73.877,
+      "sort_order": 140
+    },
+    {
+      "id": "aundh",
+      "city": "Pune",
+      "name": "Aundh",
+      "zone": "West",
+      "lat": 18.559,
+      "lng": 73.8078,
+      "sort_order": 150
+    },
+    {
+      "id": "baner",
+      "city": "Pune",
+      "name": "Baner",
+      "zone": "West",
+      "lat": 18.559,
+      "lng": 73.7868,
+      "sort_order": 160
+    },
+    {
+      "id": "pashan",
+      "city": "Pune",
+      "name": "Pashan",
+      "zone": "West",
+      "lat": 18.537,
+      "lng": 73.79,
+      "sort_order": 170
+    },
+    {
+      "id": "bavdhan",
+      "city": "Pune",
+      "name": "Bavdhan",
+      "zone": "West",
+      "lat": 18.52,
+      "lng": 73.77,
+      "sort_order": 180
+    },
+    {
+      "id": "kothrud",
+      "city": "Pune",
+      "name": "Kothrud",
+      "zone": "West",
+      "lat": 18.5074,
+      "lng": 73.8077,
+      "sort_order": 190
+    },
+    {
+      "id": "karve_nagar",
+      "city": "Pune",
+      "name": "Karve Nagar",
+      "zone": "West",
+      "lat": 18.487,
+      "lng": 73.81,
+      "sort_order": 200
+    },
+    {
+      "id": "sinhagad_road",
+      "city": "Pune",
+      "name": "Sinhagad Road",
+      "zone": "South",
+      "lat": 18.48,
+      "lng": 73.82,
+      "sort_order": 210
+    },
+    {
+      "id": "katraj",
+      "city": "Pune",
+      "name": "Katraj",
+      "zone": "South",
+      "lat": 18.45,
+      "lng": 73.86,
+      "sort_order": 220
+    },
+    {
+      "id": "hinjawadi",
+      "city": "Pune",
+      "name": "Hinjawadi",
+      "zone": "West",
+      "lat": 18.5913,
+      "lng": 73.7389,
+      "sort_order": 230
+    },
+    {
+      "id": "wakad",
+      "city": "Pune",
+      "name": "Wakad",
+      "zone": "West",
+      "lat": 18.5975,
+      "lng": 73.7625,
+      "sort_order": 240
+    },
+    {
+      "id": "pimple_saudagar",
+      "city": "Pune",
+      "name": "Pimple Saudagar",
+      "zone": "West",
+      "lat": 18.6,
+      "lng": 73.79,
+      "sort_order": 250
+    },
+    {
+      "id": "pimpri",
+      "city": "Pune",
+      "name": "Pimpri",
+      "zone": "West",
+      "lat": 18.6279,
+      "lng": 73.8009,
+      "sort_order": 260
+    },
+    {
+      "id": "chinchwad",
+      "city": "Pune",
+      "name": "Chinchwad",
+      "zone": "West",
+      "lat": 18.642,
+      "lng": 73.799,
+      "sort_order": 270
+    }
+  ]
+}
