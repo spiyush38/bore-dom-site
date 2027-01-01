@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spiyush38.github.io/bore-dom-site/sitemap.xml

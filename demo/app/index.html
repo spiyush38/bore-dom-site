@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/bore-dom-site/demo/app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Try the bore-dom demo: pick what you're up for today, see verified people in Pune who picked the same, and send an invite tied to a shared plan. Sample profiles, nothing is saved.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="bore-dom">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <title>bore-dom — interactive demo</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FFFFFF; }
+    #demo-loading {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 18px;
+      background: #FFFFFF; color: #0A0A0C;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      z-index: 10;
+    }
+    #demo-loading .tile {
+      width: 64px; height: 64px; border-radius: 16px; background: #0A0A0C;
+      display: flex; align-items: center; justify-content: center;
+      color: #FFFFFF; font-weight: 800; font-size: 34px; letter-spacing: -1.5px;
+    }
+    #demo-loading .tile i { color: #6C4CF1; font-style: normal; }
+    #demo-loading p { margin: 0; font-size: 14px; color: #6E6E78; }
+  </style>
+</head>
+<body>
+  <div id="demo-loading" role="status" aria-live="polite">
+    <div class="tile">b<i>.</i></div>
+    <p>Loading the bore-dom demo…</p>
+  </div>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('demo-loading');
+      if (el) el.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

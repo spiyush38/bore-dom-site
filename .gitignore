@@ -1,0 +1,9 @@
+# Python bytecode from build.py / preview.py
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
