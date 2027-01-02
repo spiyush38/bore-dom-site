@@ -83,6 +83,62 @@
       "emoji": "🏟️",
       "description": "Match screenings, stadium days, and friendly arguments about the game.",
       "sort_order": 120
+    },
+    {
+      "id": "quiet",
+      "label": "Quiet & slow",
+      "emoji": "📖",
+      "description": "Silent reading, journaling, park benches, and calm company.",
+      "sort_order": 130
+    },
+    {
+      "id": "wellness",
+      "label": "Reset & unwind",
+      "emoji": "🌿",
+      "description": "Meditation, breathwork, sunset stretches, and slowing down.",
+      "sort_order": 140
+    },
+    {
+      "id": "music",
+      "label": "Music & vinyl",
+      "emoji": "🎧",
+      "description": "Indie gigs, listening sessions, vinyl hunting, and open mics.",
+      "sort_order": 150
+    },
+    {
+      "id": "tech",
+      "label": "Tech & ideas",
+      "emoji": "💡",
+      "description": "Startup coffees, AI chats, design critiques, and curious minds.",
+      "sort_order": 160
+    },
+    {
+      "id": "pets",
+      "label": "Pets & animals",
+      "emoji": "🐕",
+      "description": "Dog walks, cat cafes, pet playdates, and birdwatching.",
+      "sort_order": 170
+    },
+    {
+      "id": "shop",
+      "label": "Markets & thrift",
+      "emoji": "🛍️",
+      "description": "Flea markets, thrift hunting, plant nurseries, and local finds.",
+      "sort_order": 180
+    },
+    {
+      "id": "late",
+      "label": "Late night",
+      "emoji": "🌃",
+      "description": "Midnight chai, late drives, stargazing, and night walks.",
+      "sort_order": 190
+    },
+    {
+      "id": "seasonal",
+      "label": "Rain & outdoors",
+      "emoji": "🌧️",
+      "description": "Monsoon drives, sunrise points, picnics, and weekend camping.",
+      "sort_order": 200
     }
   ],
   "interests": [
@@ -117,6 +173,30 @@
       "emoji": "🎲",
       "description": "Low-pressure games and a long conversation.",
       "sort_order": 40
+    },
+    {
+      "id": "chai_tapri",
+      "mood_id": "coffee",
+      "label": "Chai & tapri talk",
+      "emoji": "🫖",
+      "description": "Cutting chai, bun maska, and an unhurried hour.",
+      "sort_order": 50
+    },
+    {
+      "id": "matcha",
+      "mood_id": "coffee",
+      "label": "Matcha & specialty",
+      "emoji": "🍵",
+      "description": "Pour-overs, matcha lattes, and cafe hopping.",
+      "sort_order": 60
+    },
+    {
+      "id": "bakery_run",
+      "mood_id": "coffee",
+      "label": "Bakery run",
+      "emoji": "🥖",
+      "description": "Sourdough, croissants, and a morning walk.",
+      "sort_order": 70
     },
     {
       "id": "gym",
@@ -207,6 +287,62 @@
       "sort_order": 110
     },
     {
+      "id": "tennis",
+      "mood_id": "move",
+      "label": "Tennis",
+      "emoji": "🎾",
+      "description": "Baseline rallies or a casual weekend set.",
+      "sort_order": 120
+    },
+    {
+      "id": "table_tennis",
+      "mood_id": "move",
+      "label": "Table tennis",
+      "emoji": "🏓",
+      "description": "Fast rallies and a friendly best-of-five.",
+      "sort_order": 130
+    },
+    {
+      "id": "basketball",
+      "mood_id": "move",
+      "label": "Basketball",
+      "emoji": "🏀",
+      "description": "Half-court shootaround or pickup 3v3.",
+      "sort_order": 140
+    },
+    {
+      "id": "bouldering",
+      "mood_id": "move",
+      "label": "Bouldering & climbing",
+      "emoji": "🧗",
+      "description": "Indoor walls, chalk, and solving routes.",
+      "sort_order": 150
+    },
+    {
+      "id": "boxing",
+      "mood_id": "move",
+      "label": "Boxing & MMA",
+      "emoji": "🥊",
+      "description": "Pad work, bag rounds, and a proper sweat.",
+      "sort_order": 160
+    },
+    {
+      "id": "pilates",
+      "mood_id": "move",
+      "label": "Pilates",
+      "emoji": "🤸",
+      "description": "Core work, mobility, and a coffee after.",
+      "sort_order": 170
+    },
+    {
+      "id": "skating",
+      "mood_id": "move",
+      "label": "Skating",
+      "emoji": "🛹",
+      "description": "Cruising, skateparks, or learning from scratch.",
+      "sort_order": 180
+    },
+    {
       "id": "movie",
       "mood_id": "culture",
       "label": "Movie",
@@ -263,6 +399,30 @@
       "sort_order": 70
     },
     {
+      "id": "poetry_slam",
+      "mood_id": "culture",
+      "label": "Poetry & spoken word",
+      "emoji": "🎙️",
+      "description": "Open mics, ghazals, and intimate rooms.",
+      "sort_order": 80
+    },
+    {
+      "id": "indie_cinema",
+      "mood_id": "culture",
+      "label": "Indie & world cinema",
+      "emoji": "📽️",
+      "description": "Subtitled classics and small-theatre screenings.",
+      "sort_order": 90
+    },
+    {
+      "id": "book_club",
+      "mood_id": "culture",
+      "label": "Book club",
+      "emoji": "📕",
+      "description": "One book, strong opinions, and snacks.",
+      "sort_order": 100
+    },
+    {
       "id": "dinner",
       "mood_id": "night",
       "label": "Dinner",
@@ -303,6 +463,30 @@
       "sort_order": 50
     },
     {
+      "id": "craft_beer",
+      "mood_id": "night",
+      "label": "Craft brewery",
+      "emoji": "🍺",
+      "description": "Tasting flights and a relaxed patio table.",
+      "sort_order": 60
+    },
+    {
+      "id": "rooftop",
+      "mood_id": "night",
+      "label": "Rooftop evening",
+      "emoji": "🌆",
+      "description": "Good breeze, city lights, and easy talk.",
+      "sort_order": 70
+    },
+    {
+      "id": "pub_quiz",
+      "mood_id": "night",
+      "label": "Trivia & pub quiz",
+      "emoji": "🧠",
+      "description": "Team up for a midweek quiz night.",
+      "sort_order": 80
+    },
+    {
       "id": "street_food",
       "mood_id": "food",
       "label": "Street food",
@@ -341,6 +525,38 @@
       "emoji": "🚚",
       "description": "Follow the trucks and split everything.",
       "sort_order": 50
+    },
+    {
+      "id": "misal_hunt",
+      "mood_id": "food",
+      "label": "Misal & breakfast",
+      "emoji": "🌶️",
+      "description": "Early morning Pune misal and poha runs.",
+      "sort_order": 60
+    },
+    {
+      "id": "biryani",
+      "mood_id": "food",
+      "label": "Biryani crawl",
+      "emoji": "🍛",
+      "description": "Settle the best-biryani debate in person.",
+      "sort_order": 70
+    },
+    {
+      "id": "baking",
+      "mood_id": "food",
+      "label": "Baking session",
+      "emoji": "🧁",
+      "description": "Cookies, brownies, or homemade pizza dough.",
+      "sort_order": 80
+    },
+    {
+      "id": "ramen_sushi",
+      "mood_id": "food",
+      "label": "Ramen & Asian food",
+      "emoji": "🍣",
+      "description": "Hot bowls, dim sum, and chopsticks.",
+      "sort_order": 90
     },
     {
       "id": "heritage_walk",
@@ -391,6 +607,22 @@
       "sort_order": 60
     },
     {
+      "id": "tekdi_walk",
+      "mood_id": "explore",
+      "label": "Tekdi sunrise walk",
+      "emoji": "⛰️",
+      "description": "Vetal Tekdi, ARAI, or Baner hill before the rush.",
+      "sort_order": 70
+    },
+    {
+      "id": "architecture",
+      "mood_id": "explore",
+      "label": "Old wadas & lanes",
+      "emoji": "🏘️",
+      "description": "Peth walks, old architecture, and local history.",
+      "sort_order": 80
+    },
+    {
       "id": "gaming",
       "mood_id": "play",
       "label": "Gaming",
@@ -439,6 +671,38 @@
       "sort_order": 60
     },
     {
+      "id": "escape_room",
+      "mood_id": "play",
+      "label": "Escape room",
+      "emoji": "🔐",
+      "description": "One hour, locked doors, and frantic clues.",
+      "sort_order": 70
+    },
+    {
+      "id": "go_karting",
+      "mood_id": "play",
+      "label": "Go-karting",
+      "emoji": "🏎️",
+      "description": "Fast laps and bragging rights after.",
+      "sort_order": 80
+    },
+    {
+      "id": "card_games",
+      "mood_id": "play",
+      "label": "Card games",
+      "emoji": "🃏",
+      "description": "Uno, Bluff, Poker, or Sequence over snacks.",
+      "sort_order": 90
+    },
+    {
+      "id": "darts",
+      "mood_id": "play",
+      "label": "Darts & foosball",
+      "emoji": "🎯",
+      "description": "Casual rounds and easy banter.",
+      "sort_order": 100
+    },
+    {
       "id": "city_tour",
       "mood_id": "new",
       "label": "City tour",
@@ -469,6 +733,22 @@
       "emoji": "🗣️",
       "description": "Practice a language and meet someone new.",
       "sort_order": 40
+    },
+    {
+      "id": "neighbourhood",
+      "mood_id": "new",
+      "label": "Neighbourhood walk",
+      "emoji": "🚶",
+      "description": "Explore your new area on foot with a local.",
+      "sort_order": 50
+    },
+    {
+      "id": "grocery_errands",
+      "mood_id": "new",
+      "label": "Errand buddy",
+      "emoji": "🧺",
+      "description": "Turn boring weekend errands into a hangout.",
+      "sort_order": 60
     },
     {
       "id": "pottery",
@@ -511,6 +791,38 @@
       "sort_order": 50
     },
     {
+      "id": "sketching",
+      "mood_id": "create",
+      "label": "Urban sketching",
+      "emoji": "✏️",
+      "description": "Sit at a cafe or park and draw what is around.",
+      "sort_order": 60
+    },
+    {
+      "id": "photography",
+      "mood_id": "create",
+      "label": "Film & photography",
+      "emoji": "📸",
+      "description": "35mm rolls, street portraits, or editing together.",
+      "sort_order": 70
+    },
+    {
+      "id": "diy_crafts",
+      "mood_id": "create",
+      "label": "DIY & crafts",
+      "emoji": "🧶",
+      "description": "Origami, crochet, tufting, or painting mugs.",
+      "sort_order": 80
+    },
+    {
+      "id": "study_session",
+      "mood_id": "create",
+      "label": "Study buddy",
+      "emoji": "📝",
+      "description": "Pomodoro sprints for exams, courses, or reading.",
+      "sort_order": 90
+    },
+    {
       "id": "volunteering",
       "mood_id": "give",
       "label": "Volunteering",
@@ -543,6 +855,22 @@
       "sort_order": 40
     },
     {
+      "id": "tree_planting",
+      "mood_id": "give",
+      "label": "Tree plantation",
+      "emoji": "🌱",
+      "description": "Early morning planting drives around the hills.",
+      "sort_order": 50
+    },
+    {
+      "id": "teaching_kids",
+      "mood_id": "give",
+      "label": "Weekend teaching",
+      "emoji": "🎒",
+      "description": "Help out at a local learning centre.",
+      "sort_order": 60
+    },
+    {
       "id": "drive",
       "mood_id": "road",
       "label": "Long drive",
@@ -565,6 +893,22 @@
       "emoji": "🏕️",
       "description": "A night or two outside Pune.",
       "sort_order": 30
+    },
+    {
+      "id": "ghat_drive",
+      "mood_id": "road",
+      "label": "Ghat & dam drive",
+      "emoji": "🛣️",
+      "description": "Tamhini, Mulshi, Pavana, or Lavasa loops.",
+      "sort_order": 40
+    },
+    {
+      "id": "coastal_trip",
+      "mood_id": "road",
+      "label": "Konkan road trip",
+      "emoji": "🏖️",
+      "description": "Beaches, seafood, and coastal roads.",
+      "sort_order": 50
     },
     {
       "id": "cricket_match",
@@ -597,6 +941,342 @@
       "emoji": "🏸",
       "description": "A regular weekly game with a scoreboard.",
       "sort_order": 40
+    },
+    {
+      "id": "nba_watch",
+      "mood_id": "fan",
+      "label": "Basketball watch",
+      "emoji": "🏀",
+      "description": "Playoff games and loud opinions.",
+      "sort_order": 50
+    },
+    {
+      "id": "ufc_boxing_watch",
+      "mood_id": "fan",
+      "label": "Fight night",
+      "emoji": "🥊",
+      "description": "Main cards with people who follow the sport.",
+      "sort_order": 60
+    },
+    {
+      "id": "esports_watch",
+      "mood_id": "fan",
+      "label": "Esports watch party",
+      "emoji": "🏆",
+      "description": "Valorant, CS2, or Dota majors on a big screen.",
+      "sort_order": 70
+    },
+    {
+      "id": "silent_reading",
+      "mood_id": "quiet",
+      "label": "Silent reading",
+      "emoji": "📖",
+      "description": "Read your own book side by side, no small talk needed.",
+      "sort_order": 10
+    },
+    {
+      "id": "journaling",
+      "mood_id": "quiet",
+      "label": "Journaling & planning",
+      "emoji": "📓",
+      "description": "Coffee, notebooks, and resetting for the week.",
+      "sort_order": 20
+    },
+    {
+      "id": "park_sit",
+      "mood_id": "quiet",
+      "label": "Park bench & people-watch",
+      "emoji": "🌳",
+      "description": "An unhurried hour in a shady park.",
+      "sort_order": 30
+    },
+    {
+      "id": "evening_walk",
+      "mood_id": "quiet",
+      "label": "Evening walk",
+      "emoji": "🌇",
+      "description": "No destination, just steps and fresh air.",
+      "sort_order": 40
+    },
+    {
+      "id": "puzzle_night",
+      "mood_id": "quiet",
+      "label": "Jigsaw & crosswords",
+      "emoji": "🧩",
+      "description": "Quiet table, tea, and a 1000-piece puzzle.",
+      "sort_order": 50
+    },
+    {
+      "id": "meditation",
+      "mood_id": "wellness",
+      "label": "Meditation",
+      "emoji": "🧘",
+      "description": "Guided breathwork or a quiet morning sit.",
+      "sort_order": 10
+    },
+    {
+      "id": "sunset_stretch",
+      "mood_id": "wellness",
+      "label": "Sunset stretch",
+      "emoji": "🌅",
+      "description": "Mobility, light stretching, and golden hour.",
+      "sort_order": 20
+    },
+    {
+      "id": "sound_bath",
+      "mood_id": "wellness",
+      "label": "Sound bath & breathwork",
+      "emoji": "🔔",
+      "description": "Deep rest sessions around town.",
+      "sort_order": 30
+    },
+    {
+      "id": "ice_bath",
+      "mood_id": "wellness",
+      "label": "Sauna & cold plunge",
+      "emoji": "🧊",
+      "description": "Recovery sessions and a warm drink after.",
+      "sort_order": 40
+    },
+    {
+      "id": "digital_detox",
+      "mood_id": "wellness",
+      "label": "Phone-free hangout",
+      "emoji": "📵",
+      "description": "Phones in pockets for two honest hours.",
+      "sort_order": 50
+    },
+    {
+      "id": "indie_gig",
+      "mood_id": "music",
+      "label": "Indie gig",
+      "emoji": "🎸",
+      "description": "Small venues, local bands, and fresh sets.",
+      "sort_order": 10
+    },
+    {
+      "id": "vinyl_listening",
+      "mood_id": "music",
+      "label": "Vinyl & listening bar",
+      "emoji": "💿",
+      "description": "Full albums, good speakers, zero rush.",
+      "sort_order": 20
+    },
+    {
+      "id": "open_mic",
+      "mood_id": "music",
+      "label": "Open mic night",
+      "emoji": "🎙️",
+      "description": "Acoustic sets, originals, and supportive crowds.",
+      "sort_order": 30
+    },
+    {
+      "id": "classical_music",
+      "mood_id": "music",
+      "label": "Indian classical",
+      "emoji": "🪘",
+      "description": "Sawai Gandharva spirit and baithaks.",
+      "sort_order": 40
+    },
+    {
+      "id": "playlist_swap",
+      "mood_id": "music",
+      "label": "Playlist swap",
+      "emoji": "🎧",
+      "description": "Headphones, coffee, and trading deep cuts.",
+      "sort_order": 50
+    },
+    {
+      "id": "startup_coffee",
+      "mood_id": "tech",
+      "label": "Startup & founder chat",
+      "emoji": "🚀",
+      "description": "Trade notes on products, launches, and ideas.",
+      "sort_order": 10
+    },
+    {
+      "id": "ai_tinkering",
+      "mood_id": "tech",
+      "label": "AI & tech talk",
+      "emoji": "🤖",
+      "description": "Demos, models, and nerding out over coffee.",
+      "sort_order": 20
+    },
+    {
+      "id": "design_critique",
+      "mood_id": "tech",
+      "label": "Design & craft",
+      "emoji": "📐",
+      "description": "UI, architecture, typography, and side projects.",
+      "sort_order": 30
+    },
+    {
+      "id": "philosophy_chat",
+      "mood_id": "tech",
+      "label": "Deep conversations",
+      "emoji": "💭",
+      "description": "Big questions, essays, and honest debates.",
+      "sort_order": 40
+    },
+    {
+      "id": "finance_talk",
+      "mood_id": "tech",
+      "label": "Markets & investing",
+      "emoji": "📈",
+      "description": "Personal finance, startups, and economics.",
+      "sort_order": 50
+    },
+    {
+      "id": "dog_walk",
+      "mood_id": "pets",
+      "label": "Dog park walk",
+      "emoji": "🐕",
+      "description": "Bring your dog or just come say hi.",
+      "sort_order": 10
+    },
+    {
+      "id": "cat_cafe",
+      "mood_id": "pets",
+      "label": "Cat cafe",
+      "emoji": "🐈",
+      "description": "Coffee, purrs, and zero stress.",
+      "sort_order": 20
+    },
+    {
+      "id": "birdwatching",
+      "mood_id": "pets",
+      "label": "Birdwatching",
+      "emoji": "🦜",
+      "description": "Pashan lake, Kavadi, and early binoculars.",
+      "sort_order": 30
+    },
+    {
+      "id": "pet_playdate",
+      "mood_id": "pets",
+      "label": "Pet playdate",
+      "emoji": "🐾",
+      "description": "Let the pets run while the humans talk.",
+      "sort_order": 40
+    },
+    {
+      "id": "flea_market",
+      "mood_id": "shop",
+      "label": "Flea market",
+      "emoji": "🎪",
+      "description": "Weekend pop-ups, indie makers, and snacks.",
+      "sort_order": 10
+    },
+    {
+      "id": "thrift_hunt",
+      "mood_id": "shop",
+      "label": "Thrift & vintage",
+      "emoji": "🧥",
+      "description": "Digging through racks for one great find.",
+      "sort_order": 20
+    },
+    {
+      "id": "plant_nursery",
+      "mood_id": "shop",
+      "label": "Plant nursery run",
+      "emoji": "🪴",
+      "description": "Pots, soil, and buying one too many plants.",
+      "sort_order": 30
+    },
+    {
+      "id": "book_fair",
+      "mood_id": "shop",
+      "label": "Book fair & old books",
+      "emoji": "📚",
+      "description": "Appa Balwant Chowk and second-hand gems.",
+      "sort_order": 40
+    },
+    {
+      "id": "record_shop",
+      "mood_id": "shop",
+      "label": "Antiques & curios",
+      "emoji": "🕰️",
+      "description": "Juna Bazaar, vinyls, and odd treasures.",
+      "sort_order": 50
+    },
+    {
+      "id": "midnight_chai",
+      "mood_id": "late",
+      "label": "Midnight chai",
+      "emoji": "🌙",
+      "description": "Late-night tapri, quiet roads, good company.",
+      "sort_order": 10
+    },
+    {
+      "id": "night_drive",
+      "mood_id": "late",
+      "label": "Late-night drive",
+      "emoji": "🚘",
+      "description": "Empty streets, windows down, good music.",
+      "sort_order": 20
+    },
+    {
+      "id": "stargazing",
+      "mood_id": "late",
+      "label": "Stargazing",
+      "emoji": "🔭",
+      "description": "Drive past the city glow and look up.",
+      "sort_order": 30
+    },
+    {
+      "id": "late_diner",
+      "mood_id": "late",
+      "label": "Late-night bite",
+      "emoji": "🍔",
+      "description": "Midnight rolls, dosas, or ice cream.",
+      "sort_order": 40
+    },
+    {
+      "id": "night_walk",
+      "mood_id": "late",
+      "label": "Night walk",
+      "emoji": "🌃",
+      "description": "Cool air and a calm walk after dinner.",
+      "sort_order": 50
+    },
+    {
+      "id": "monsoon_drive",
+      "mood_id": "seasonal",
+      "label": "Monsoon drive",
+      "emoji": "🌧️",
+      "description": "Misty ghats, hot bhajiyas, and waterfalls.",
+      "sort_order": 10
+    },
+    {
+      "id": "sunrise_point",
+      "mood_id": "seasonal",
+      "label": "Sunrise chase",
+      "emoji": "🌄",
+      "description": "Early alarm, thermos of chai, first light.",
+      "sort_order": 20
+    },
+    {
+      "id": "picnic",
+      "mood_id": "seasonal",
+      "label": "Park picnic",
+      "emoji": "🧺",
+      "description": "Blanket, snacks, and an easy afternoon.",
+      "sort_order": 30
+    },
+    {
+      "id": "camping",
+      "mood_id": "seasonal",
+      "label": "Lakeside camping",
+      "emoji": "⛺",
+      "description": "Pavana or Bhandardara under the stars.",
+      "sort_order": 40
+    },
+    {
+      "id": "kayaking",
+      "mood_id": "seasonal",
+      "label": "Kayaking & paddling",
+      "emoji": "🛶",
+      "description": "Calm morning water outside the city.",
+      "sort_order": 50
     }
   ],
   "areas": [
